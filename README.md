@@ -1,16 +1,33 @@
 
 <h1 align="center">Securing your code with GitHub</h1>
 
-<h5 align="center"><a href="https://github.com/joshjohanning">@joshjohanning</a> <a href="https://github.com/mickeygousset">@mickeygousset</a>
-<a href="https://github.com/writingpanda">@writingpanda</a>
-<a href="https://github.com/felickz">@felickz</a>
-<a href="https://github.com/tspascoal">@tspascoal</a>
+<h5 align="center">
+  Maintained by <a href="https://github.com/devanshgupt0008-alt">@devanshgupt0008-alt</a> (Devansh Gupta)
 </h5>
 
+<p align="center"><sub>Original workshop by <a href="https://github.com/joshjohanning">@joshjohanning</a>, <a href="https://github.com/mickeygousset">@mickeygousset</a>,
+<a href="https://github.com/writingpanda">@writingpanda</a>,
+<a href="https://github.com/felickz">@felickz</a>,
+<a href="https://github.com/tspascoal">@tspascoal</a></sub></p>
+
 <p align="center">
-  <a href="#workshop-labs">Workshop Labs</a>
-  <a href="#book-resources">Resources</a>
+  <a href="#security-setup">Security Setup</a> •
+  <a href="#workshop-labs">Workshop Labs</a> •
+  <a href="#book-resources">Resources</a> •
+  <a href="https://github.com/devanshgupt0008-alt">GitHub Profile</a>
 </p>
+
+## Security Setup
+
+Configured by [`@devanshgupt0008-alt`](https://github.com/devanshgupt0008-alt):
+
+- **Security Policy:** [SECURITY.md](./SECURITY.md)
+- **Code Scanning (CodeQL):** [.github/workflows/codeql.yml](./.github/workflows/codeql.yml)
+- **Dependency Updates (Dependabot):** [.github/dependabot.yml](./.github/dependabot.yml)
+- **Code Ownership:** [.github/CODEOWNERS](./.github/CODEOWNERS)
+- **Lab 8 EC Custom Secret Pattern Guide:** [_labs/lab8-custom-pattern-solution.md](./_labs/lab8-custom-pattern-solution.md)
+
+---
 
 - **Who is this for**: Enterprise - Engineering Leadership, Enterprise - Developers, Open Source Developers or Maintainers, Security Professionals, Startups, Security Leadership, Educators
 - **What you'll learn**: Here at GitHub, we like to say that "found means fixed." That's because when issues are found they can more easily be fixed. In this workshop you'll dive into a repository filled with security alerts and begin to remediate them using GitHub Advanced Security (GHAS) and Dependabot, effectively maintaining code integrity. You'll also encounter and resolve a few security issues using Copilot Autofix. The end goal? To learn and develop strategies to motivate your developers to turn reactive fixes into proactive security habits.
