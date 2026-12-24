@@ -64,3 +64,13 @@ config/*.yml
 
 # System Files
 .DS_Store
+
+# Secrets & Keys
+secrets.txt
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.key
+*.pem
